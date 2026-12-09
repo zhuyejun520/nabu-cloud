@@ -1,0 +1,279 @@
+{
+  "release": "v1.0",
+  "repo": "zhuyejun520/nabu-cloud",
+  "files": [
+    {
+      "folder": "IPA软件",
+      "name": "Via Browser_2.1.0.ipa",
+      "combined": "IPA软件_Via Browser_2.1.0.ipa",
+      "encoded": "SVBB6L2v5Lu2X1ZpYSBCcm93c2VyXzIuMS4wLmlwYQ",
+      "size": 2284907,
+      "sha256": "19e328b638f05e45d2926e09bd06074ed47b9b00b8ad83bd09a5cf5a326a9851",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X1ZpYSBCcm93c2VyXzIuMS4wLmlwYQ"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "ChatGPTw15.ipa",
+      "combined": "IPA软件_ChatGPTw15.ipa",
+      "encoded": "SVBB6L2v5Lu2X0NoYXRHUFR3MTUuaXBh",
+      "size": 2535370,
+      "sha256": "4280e854dc53cecefa8609413d25fc36b0f23aba1f291e7ebfe2e6e3dcb58059",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X0NoYXRHUFR3MTUuaXBh"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "Egern-1.19.1(4).ipa",
+      "combined": "IPA软件_Egern-1.19.1(4).ipa",
+      "encoded": "SVBB6L2v5Lu2X0VnZXJuLTEuMTkuMSg0KS5pcGE",
+      "size": 16774433,
+      "sha256": "3d22079a2c41ced4c31b071c8befda23bc17f22ed62539ed584e9fad443f3e8a",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X0VnZXJuLTEuMTkuMSg0KS5pcGE"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "OPPO 互联_1.5.1(1).ipa",
+      "combined": "IPA软件_OPPO 互联_1.5.1(1).ipa",
+      "encoded": "SVBB6L2v5Lu2X09QUE8g5LqS6IGUXzEuNS4xKDEpLmlwYQ",
+      "size": 43256552,
+      "sha256": "1da74187c970a6800521646c1ef68038d3a94605e025d41f77993c0fc7357003",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X09QUE8g5LqS6IGUXzEuNS4xKDEpLmlwYQ"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "BiliSail-1.3.2+7-ios-arm64-unsigned.ipa",
+      "combined": "IPA软件_BiliSail-1.3.2+7-ios-arm64-unsigned.ipa",
+      "encoded": "SVBB6L2v5Lu2X0JpbGlTYWlsLTEuMy4yKzctaW9zLWFybTY0LXVuc2lnbmVkLmlwYQ",
+      "size": 48670926,
+      "sha256": "bbfad1385018009c3571c5b6f3feff2dd560a07e1965ef44c781f820bfc3b5a3",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X0JpbGlTYWlsLTEuMy4yKzctaW9zLWFybTY0LXVuc2lnbmVkLmlwYQ"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "云原神_7.2.0.ipa",
+      "combined": "IPA软件_云原神_7.2.0.ipa",
+      "encoded": "SVBB6L2v5Lu2X-S6keWOn-elnl83LjIuMC5pcGE",
+      "size": 63552692,
+      "sha256": "7a07eb5de032da112775f34c6c826ea2fb9c7bf7f8370030296f50b7a18cf892",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X-S6keWOn-elnl83LjIuMC5pcGE"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "画世界Pro_3.4.5.ipa",
+      "combined": "IPA软件_画世界Pro_3.4.5.ipa",
+      "encoded": "SVBB6L2v5Lu2X-eUu-S4lueVjFByb18zLjQuNS5pcGE",
+      "size": 76854517,
+      "sha256": "5a21921b2758092a15cc95ef108be9b921028911e6b51a05c55d69fa725d0a67",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X-eUu-S4lueVjFByb18zLjQuNS5pcGE"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "云绝区零_3.4.0.ipa",
+      "combined": "IPA软件_云绝区零_3.4.0.ipa",
+      "encoded": "SVBB6L2v5Lu2X-S6kee7neWMuumbtl8zLjQuMC5pcGE",
+      "size": 78288086,
+      "sha256": "40d3a39d89affc8ce74c436e2f1fc05647050ccdb7c8042ab79cde7689e28bba",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X-S6kee7neWMuumbtl8zLjQuMC5pcGE"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "云星穹铁道_4.7.0.ipa",
+      "combined": "IPA软件_云星穹铁道_4.7.0.ipa",
+      "encoded": "SVBB6L2v5Lu2X-S6keaYn-epuemTgemBk180LjcuMC5pcGE",
+      "size": 78310910,
+      "sha256": "ee8e16ff10a654553aad3fdb59c1977862d839052dec245ae869f125f96838b8",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X-S6keaYn-epuemTgemBk180LjcuMC5pcGE"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "Telegram Messenger_13.5.ipa",
+      "combined": "IPA软件_Telegram Messenger_13.5.ipa",
+      "encoded": "SVBB6L2v5Lu2X1RlbGVncmFtIE1lc3Nlbmdlcl8xMy41LmlwYQ",
+      "size": 119798370,
+      "sha256": "857aeb4760fdcfbf8d9b1a76a56c4a1d34eedb80a0bf2e84fe4bbdb573f41347",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X1RlbGVncmFtIE1lc3Nlbmdlcl8xMy41LmlwYQ"
+      ]
+    },
+    {
+      "folder": "多系统引导",
+      "name": "Nabu-Visor-Installer-safe.zip",
+      "combined": "多系统引导_Nabu-Visor-Installer-safe.zip",
+      "encoded": "5aSa57O757uf5byV5a-8X05hYnUtVmlzb3ItSW5zdGFsbGVyLXNhZmUuemlw",
+      "size": 177965085,
+      "sha256": "6fa32fda17b9b2080a250116dc3b29af4fd1ae43d9f05c2031c683160f3ec936",
+      "split": false,
+      "parts": [
+        "5aSa57O757uf5byV5a-8X05hYnUtVmlzb3ItSW5zdGFsbGVyLXNhZmUuemlw"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "Terraria_4.5.0.ipa",
+      "combined": "IPA软件_Terraria_4.5.0.ipa",
+      "encoded": "SVBB6L2v5Lu2X1RlcnJhcmlhXzQuNS4wLmlwYQ",
+      "size": 189283070,
+      "sha256": "5cf22795cb7ec546823ff38e9e6f8136411ba39421704c024a80893ca023b806",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X1RlcnJhcmlhXzQuNS4wLmlwYQ"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "小红书_9.55_去水印.ipa",
+      "combined": "IPA软件_小红书_9.55_去水印.ipa",
+      "encoded": "SVBB6L2v5Lu2X-Wwj-e6ouS5pl85LjU1X-WOu-awtOWNsC5pcGE",
+      "size": 218354829,
+      "sha256": "f40f3d0fe38910d377bb675151ff21f7fe50bf79bef5455ef9d744db5807cd58",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X-Wwj-e6ouS5pl85LjU1X-WOu-awtOWNsC5pcGE"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "Instagram.ipa",
+      "combined": "IPA软件_Instagram.ipa",
+      "encoded": "SVBB6L2v5Lu2X0luc3RhZ3JhbS5pcGE",
+      "size": 234810094,
+      "sha256": "d544d561e66d9daebd485f42325ae2ca0e9fed548d18bad8a8464d8c55ba8b1b",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X0luc3RhZ3JhbS5pcGE"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "QQ音乐_21.0.5.ipa",
+      "combined": "IPA软件_QQ音乐_21.0.5.ipa",
+      "encoded": "SVBB6L2v5Lu2X1FR6Z-z5LmQXzIxLjAuNS5pcGE",
+      "size": 235652379,
+      "sha256": "01b71d3ddeeea9339673c75c20bc10038921e4ca67714c79eba8283fea89d47c",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X1FR6Z-z5LmQXzIxLjAuNS5pcGE"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "哔哩哔哩_8.90.1_去广告.ipa",
+      "combined": "IPA软件_哔哩哔哩_8.90.1_去广告.ipa",
+      "encoded": "SVBB6L2v5Lu2X-WTlOWTqeWTlOWTqV84LjkwLjFf5Y675bm_5ZGKLmlwYQ",
+      "size": 267840848,
+      "sha256": "710d1efcd713624b65abac75389c92c9c3de93a9a498d6aaec4bd15c464b4380",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X-WTlOWTqeWTlOWTqV84LjkwLjFf5Y675bm_5ZGKLmlwYQ"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "番茄小说Max_7.4.3.ipa",
+      "combined": "IPA软件_番茄小说Max_7.4.3.ipa",
+      "encoded": "SVBB6L2v5Lu2X-eVquiMhOWwj-ivtE1heF83LjQuMy5pcGE",
+      "size": 311502620,
+      "sha256": "d49dfda2edefe860feb6ba31c1d65081e70e33c8fbaa82ad6d42cae7a285698b",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X-eVquiMhOWwj-ivtE1heF83LjQuMy5pcGE"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "QQ_9.3.90.ipa",
+      "combined": "IPA软件_QQ_9.3.90.ipa",
+      "encoded": "SVBB6L2v5Lu2X1FRXzkuMy45MC5pcGE",
+      "size": 374018977,
+      "sha256": "af74e2d0b0eaed8c5a90efafab9845d1417219ada4b21b3137cfaaece8c18100",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X1FRXzkuMy45MC5pcGE"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "Minecraft-1.21.21(1).ipa",
+      "combined": "IPA软件_Minecraft-1.21.21(1).ipa",
+      "encoded": "SVBB6L2v5Lu2X01pbmVjcmFmdC0xLjIxLjIxKDEpLmlwYQ",
+      "size": 511410089,
+      "sha256": "cde72f3ddadbb4c56ca7d65f89656d03b2e794fa986c467eb691553a37ccc87e",
+      "split": false,
+      "parts": [
+        "SVBB6L2v5Lu2X01pbmVjcmFmdC0xLjIxLjIxKDEpLmlwYQ"
+      ]
+    },
+    {
+      "folder": "IPadOS",
+      "name": "GPU390-Installer-20261129-r2-no-os.zip",
+      "combined": "IPadOS_GPU390-Installer-20261129-r2-no-os.zip",
+      "encoded": "SVBhZE9TX0dQVTM5MC1JbnN0YWxsZXItMjAyNjExMjktcjItbm8tb3Muemlw",
+      "size": 714092304,
+      "sha256": "f427ec4fbda3a733ce067d81d28f55121eea948d6f01d16ed6b898e173e20ce4",
+      "split": false,
+      "parts": [
+        "SVBhZE9TX0dQVTM5MC1JbnN0YWxsZXItMjAyNjExMjktcjItbm8tb3Muemlw"
+      ]
+    },
+    {
+      "folder": "IPadOS",
+      "name": "hackios054-Installer-20261206-r2-no-os.zip",
+      "combined": "IPadOS_hackios054-Installer-20261206-r2-no-os.zip",
+      "encoded": "SVBhZE9TX2hhY2tpb3MwNTQtSW5zdGFsbGVyLTIwMjYxMjA2LXIyLW5vLW9zLnppcA",
+      "size": 715027329,
+      "sha256": "25fde59744aa46b33f924a25f8d3dfa205a94af6ee1705293d3db6a38cc37454",
+      "split": true,
+      "parts": [
+        "SVBhZE9TX2hhY2tpb3MwNTQtSW5zdGFsbGVyLTIwMjYxMjA2LXIyLW5vLW9zLnppcA.part001",
+        "SVBhZE9TX2hhY2tpb3MwNTQtSW5zdGFsbGVyLTIwMjYxMjA2LXIyLW5vLW9zLnppcA.part002",
+        "SVBhZE9TX2hhY2tpb3MwNTQtSW5zdGFsbGVyLTIwMjYxMjA2LXIyLW5vLW9zLnppcA.part003",
+        "SVBhZE9TX2hhY2tpb3MwNTQtSW5zdGFsbGVyLTIwMjYxMjA2LXIyLW5vLW9zLnppcA.part004"
+      ]
+    },
+    {
+      "folder": "IPA软件",
+      "name": "Phigros_3.0.1.ipa",
+      "combined": "IPA软件_Phigros_3.0.1.ipa",
+      "encoded": "SVBB6L2v5Lu2X1BoaWdyb3NfMy4wLjEuaXBh",
+      "size": 1305921666,
+      "sha256": "720b4c03737d21fe0dc767e79550052e93de29c1c2a0aab512b62a8c421ab980",
+      "split": true,
+      "parts": [
+        "SVBB6L2v5Lu2X1BoaWdyb3NfMy4wLjEuaXBh.part001",
+        "SVBB6L2v5Lu2X1BoaWdyb3NfMy4wLjEuaXBh.part002",
+        "SVBB6L2v5Lu2X1BoaWdyb3NfMy4wLjEuaXBh.part003",
+        "SVBB6L2v5Lu2X1BoaWdyb3NfMy4wLjEuaXBh.part004",
+        "SVBB6L2v5Lu2X1BoaWdyb3NfMy4wLjEuaXBh.part005",
+        "SVBB6L2v5Lu2X1BoaWdyb3NfMy4wLjEuaXBh.part006",
+        "SVBB6L2v5Lu2X1BoaWdyb3NfMy4wLjEuaXBh.part007"
+      ]
+    }
+  ]
+}
