@@ -3,6 +3,18 @@
   "repo": "zhuyejun520/nabu-cloud",
   "files": [
     {
+      "folder": "补丁包",
+      "name": "bilibili-video-black-screen-fix-20261207.zip",
+      "combined": "补丁包_bilibili-video-black-screen-fix-20261207.zip",
+      "encoded": "6KGl5LiB5YyFX2JpbGliaWxpLXZpZGVvLWJsYWNrLXNjcmVlbi1maXgtMjAyNjEyMDcuemlw",
+      "size": 18641,
+      "sha256": "d0ad69a0aac6f3df2bde853584310da57dcb82bb9663545cb8a03ab8f7cc853d",
+      "split": false,
+      "parts": [
+        "6KGl5LiB5YyFX2JpbGliaWxpLXZpZGVvLWJsYWNrLXNjcmVlbi1maXgtMjAyNjEyMDcuemlw"
+      ]
+    },
+    {
       "folder": "IPA软件",
       "name": "Via Browser_2.1.0.ipa",
       "combined": "IPA软件_Via Browser_2.1.0.ipa",
